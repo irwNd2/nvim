@@ -9,6 +9,7 @@ require("conform").setup({
 		typescript = { "prettier" },
 		typescriptreact = { "prettier" },
 		vue = { "prettier" },
+		svelte = { "prettier" },
 		css = { "prettier" },
 		scss = { "prettier" },
 		html = { "prettier" },

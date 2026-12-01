@@ -52,6 +52,10 @@ vim.lsp.config("vue_ls", {
 	capabilities = capabilities,
 })
 
+vim.lsp.config("svelte", {
+	capabilities = capabilities,
+})
+
 vim.lsp.config("tailwindcss", {
 	capabilities = capabilities,
 })
@@ -78,6 +82,7 @@ vim.lsp.enable({
 	"lua_ls",
 	"ts_ls",
 	"vue_ls",
+	"svelte",
 	"tailwindcss",
 	"eslint",
 	"gopls",
