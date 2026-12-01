@@ -1,6 +1,5 @@
 vim.g.mapleader = " "
 vim.g.maplocalleader = " "
-vim.g.netrw_liststyle = 3
 vim.g.netrw_winsize = 25
 vim.cmd("colorscheme lunaperche")
 
@@ -40,3 +39,6 @@ opt.completeopt = { "menu", "menuone", "noselect" }
 opt.swapfile = false
 opt.backup = false
 opt.writebackup = false
+
+vim.g.netrw_liststyle = 1
+vim.g.netrw_list_cmd = "ls -laH"

@@ -18,3 +18,10 @@ vim.api.nvim_create_autocmd("BufReadPost", {
 		end
 	end,
 })
+
+vim.api.nvim_create_autocmd("BufEnter", {
+  pattern = { "*.png", "*.jpg", "*.jpeg", "*.webp" },
+  callback = function()
+    vim.cmd("terminal viu " .. vim.fn.expand("%"))
+  end,
+})
